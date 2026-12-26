@@ -1,0 +1,10 @@
+id,date,merchant,amount
+1,2026-12-01,Super Market,250.50
+2,2026-12-01,Gas Station,300
+3,2026-12-02,  coffee shop ,18
+3,2026-12-02,  coffee shop ,18
+4,2026-12-02,Electronics,12500
+5,2026-12-03,Pharmacy,
+6,2026-12-03,Book Store,abc
+7,2026-12-04,super market,99.90
+8,2026-12-04,Pharmacy,-50
